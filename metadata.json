@@ -1,0 +1,6 @@
+{
+  "name": "Apna Kisan Store",
+  "description": "भारत का भरोसेमंद ऑनलाइन कृषि स्टोर — बीज, खाद, कीटनाशक, औजार, सिंचाई और पशुपालन सामान पूरे भारत में डिलीवरी और Cash on Delivery के साथ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
